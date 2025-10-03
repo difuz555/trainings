@@ -1,0 +1,17 @@
+.form_record {
+    display: flex;
+    gap: 20px;
+}
+
+.form_record_input {
+    display: flex;
+    flex-direction: column;
+}
+
+.table_records {
+    margin-top: 20px;
+}
+
+.th_table {
+    padding-right: 15px;
+}
